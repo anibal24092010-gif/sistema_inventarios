@@ -1,0 +1,6 @@
+com\mycompany\sistema_inventarios\JakartaRestConfiguration.class
+com\mycompany\sistema_inventarios\resources\JakartaEE10Resource.class
+com\mycompany\sistema_inventarios\servlet\usuarioservlet.class
+com\mycompany\sistema_inventarios\dao\usuarioDAO.class
+com\mycompany\sistema_inventarios\conexion\conexionBD.class
+com\mycompany\sistema_inventarios\modelo\usuario.class
